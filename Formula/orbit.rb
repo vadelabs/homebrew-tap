@@ -1,24 +1,24 @@
 class Orbit < Formula
   desc "Control and build Orbit apps from the command line"
   homepage "https://orbitapps.io"
-  version "2026.11.30-1"
+  version "2026.12.19-1"
 
   # macOS: Apple Silicon only (Intel Macs are not built).
   on_macos do
     on_arm do
-      url "https://github.com/vadelabs/homebrew-tap/releases/download/orbit-cli-v2026.11.30-1/orbit-darwin-arm64"
-      sha256 "22bf65561949b94933c99ff4ba15c9e18bb87047075e715d31d3cc772f17d032"
+      url "https://github.com/vadelabs/homebrew-tap/releases/download/orbit-cli-v2026.12.19-1/orbit-darwin-arm64"
+      sha256 "fc893057e5403eacbe9eb78bf5c6ba74c5d1f3964d21c52de44909c9bac1272e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/vadelabs/homebrew-tap/releases/download/orbit-cli-v2026.11.30-1/orbit-linux-arm64"
-      sha256 "79faddf6469184ca0999d0a421fe12d4d3849217cbe5ac6feade420325f3d3d0"
+      url "https://github.com/vadelabs/homebrew-tap/releases/download/orbit-cli-v2026.12.19-1/orbit-linux-arm64"
+      sha256 "767bcb50814ec4afc9909bb3a79ba52c6ca00890def4cede852661eda996f696"
     end
     on_intel do
-      url "https://github.com/vadelabs/homebrew-tap/releases/download/orbit-cli-v2026.11.30-1/orbit-linux-amd64"
-      sha256 "acd5cdd9d67e0ada4781d0426fd462aadce9036b363a9bf907096cc89d92f9cd"
+      url "https://github.com/vadelabs/homebrew-tap/releases/download/orbit-cli-v2026.12.19-1/orbit-linux-amd64"
+      sha256 "bdfbf3015d601c6f65be5fac825e6dc0c7cdbac4877d8d8e374a4314dfbbcdf8"
     end
   end
 
