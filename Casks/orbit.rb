@@ -1,8 +1,8 @@
 cask "orbit" do
-  version "2026.1129.1"
-  sha256 "7eb24830118b02e9ba11fc278ec2c5b98a409d9293a30752e2df5fbfb67f70ca"
+  version "2026.1219.1"
+  sha256 "926e39c335d505b9d1181d6f4b6a0e2a83140e3a052f596715d30630ec745d39"
 
-  url "https://github.com/vadelabs/homebrew-tap/releases/download/orbit-desktop-v2026.1129.1/Orbit-2026.1129.1-arm64.dmg"
+  url "https://github.com/vadelabs/homebrew-tap/releases/download/orbit-desktop-v2026.1219.1/Orbit-2026.1219.1-arm64.dmg"
   name "Orbit"
   desc "Explore, build and ship apps from a window of its own"
   homepage "https://orbitapps.io"
