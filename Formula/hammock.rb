@@ -1,7 +1,7 @@
 class Hammock < Formula
   desc "Record, edit and export Hammock videos from the command line"
   homepage "https://hammock.video"
-  version "2026.12.22-1"
+  version "2026.12.25-1"
 
   # Linux only. On a Mac the cask ships the CLI inside Hammock.app
   # (`brew install --cask vadelabs/tap/hammock`); a formula on the Mac too
@@ -11,19 +11,19 @@ class Hammock < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/vadelabs/homebrew-tap/releases/download/hammock-cli-v2026.12.22-1/hammock-darwin-arm64"
-      sha256 "f88451d3f4b5683a29a1361251024dc56927f0dc7c42f92f42e352e76045eb39"
+      url "https://github.com/vadelabs/homebrew-tap/releases/download/hammock-cli-v2026.12.25-1/hammock-darwin-arm64"
+      sha256 "51301c7872c2e5df83f99261d8777aa4f0b6c3f6ffe80ff07a4559f921ce59ec"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/vadelabs/homebrew-tap/releases/download/hammock-cli-v2026.12.22-1/hammock-linux-arm64"
-      sha256 "88aeecde08f513a1b6b15cb91d1c622b584e0bb2ae524aa575badf497196d8c3"
+      url "https://github.com/vadelabs/homebrew-tap/releases/download/hammock-cli-v2026.12.25-1/hammock-linux-arm64"
+      sha256 "d361395a1b1304473836a94a8ba391624148608f1809e45c6be1a4c5a7995a33"
     end
     on_intel do
-      url "https://github.com/vadelabs/homebrew-tap/releases/download/hammock-cli-v2026.12.22-1/hammock-linux-amd64"
-      sha256 "66ecffabd3d97c744c04a15fd669ddbe16f6a6c480644d8047ddd995e9f1b67f"
+      url "https://github.com/vadelabs/homebrew-tap/releases/download/hammock-cli-v2026.12.25-1/hammock-linux-amd64"
+      sha256 "e61a813b96b0abb092d4cab9a83216209258f66299346529ad258f9512ee9827"
     end
   end
 
