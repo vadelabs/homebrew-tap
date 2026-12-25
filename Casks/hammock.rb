@@ -1,8 +1,8 @@
 cask "hammock" do
-  version "2026.1225.1"
-  sha256 "cecbf44365f292c3893fa905d07278fd2e03be60f85d7776ef63b1bec45274fd"
+  version "2026.1225.2"
+  sha256 "a3e20e462b3bcf1c3a1dd1c0d225ce1fca1fa0998c141761b0f9c144bbdaf06d"
 
-  url "https://github.com/vadelabs/homebrew-tap/releases/download/hammock-desktop-v2026.1225.1/Hammock-2026.1225.1-arm64.dmg"
+  url "https://github.com/vadelabs/homebrew-tap/releases/download/hammock-desktop-v2026.1225.2/Hammock-2026.1225.2-arm64.dmg"
   name "Hammock"
   desc "Pair, record and edit videos from the menu bar"
   homepage "https://hammock.video"
@@ -21,6 +21,7 @@ cask "hammock" do
   # is what --zap asks for. The last is the CLI's config and its login.
   zap trash: [
     "~/Library/Application Support/video.hammock.desktop",
+    "~/Library/Application Support/video.hammock.hammockd",
     "~/Library/Caches/video.hammock.desktop",
     "~/Library/Preferences/video.hammock.desktop.plist",
     "~/Library/WebKit/video.hammock.desktop",
