@@ -1,8 +1,8 @@
 cask "hammock" do
-  version "2026.1226.3"
-  sha256 "86753e25422bb010bd7e2563b233f13cdb799ee4e023bf8c4af72db584d51a26"
+  version "2026.1227.1"
+  sha256 "6b22deb1a67c10d0a24b748a2273ebab94b9e46eae2876a416cf20b9280dc651"
 
-  url "https://github.com/vadelabs/homebrew-tap/releases/download/hammock-desktop-v2026.1226.3/Hammock-2026.1226.3-arm64.dmg"
+  url "https://github.com/vadelabs/homebrew-tap/releases/download/hammock-desktop-v2026.1227.1/Hammock-2026.1227.1-arm64.dmg"
   name "Hammock"
   desc "Pair, record and edit videos from the menu bar"
   homepage "https://hammock.video"
